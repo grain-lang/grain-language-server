@@ -76,7 +76,9 @@
       {
         "scopeName": "markdown.grain.codeblock",
         "path": "./syntaxes/markdown.json",
-        "injectTo": ["text.html.markdown"],
+        "injectTo": [
+          "text.html.markdown"
+        ],
         "embeddedLanguages": {
           "meta.embedded.block.grain": "grain"
         }
