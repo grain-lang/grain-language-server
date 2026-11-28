@@ -72,6 +72,16 @@
         "language": "grain-type",
         "scopeName": "source.grain-type",
         "path": "./syntaxes/grain-type.json"
+      },
+      {
+        "scopeName": "markdown.grain.codeblock",
+        "path": "./syntaxes/markdown.json",
+        "injectTo": [
+          "text.html.markdown"
+        ],
+        "embeddedLanguages": {
+          "meta.embedded.block.grain": "grain"
+        }
       }
     ],
     "configurationDefaults": {
