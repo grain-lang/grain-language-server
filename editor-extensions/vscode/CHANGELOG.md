@@ -1,6 +1,16 @@
 # Changelog
 All notable changes to the `vscode-grain` extension will be documented in this file.
 
+## [0.21.0](https://www.github.com/grain-lang/grain-language-server/compare/vscode-grain-v0.20.0...vscode-grain-v0.21.0) (2026-12-23)
+
+
+### Features
+
+* Drop support for `import` and `export` ([#185](https://www.github.com/grain-lang/grain-language-server/issues/185)) ([05d77fa](https://www.github.com/grain-lang/grain-language-server/commit/05d77fa75898f0856a2ba82549f6ed0f3844f9fd))
+* Remove unused `pattern` keyword ([#184](https://www.github.com/grain-lang/grain-language-server/issues/184)) ([e78d3a1](https://www.github.com/grain-lang/grain-language-server/commit/e78d3a1bf820e431b1d208d80e741398c30e37c2))
+* Support highlighting in markdown ([#187](https://www.github.com/grain-lang/grain-language-server/issues/187)) ([c4ac4de](https://www.github.com/grain-lang/grain-language-server/commit/c4ac4ded23f7848f4fe518c8b58382ac4a86e834))
+* **vscode:** Add Language Status Item ([#179](https://www.github.com/grain-lang/grain-language-server/issues/179)) ([a02dd63](https://www.github.com/grain-lang/grain-language-server/commit/a02dd6336bf237af1ee6fda4d3c606586214e182))
+
 ## [0.20.0](https://www.github.com/grain-lang/grain-language-server/compare/vscode-grain-v0.19.0...vscode-grain-v0.20.0) (2024-03-27)
 
 
