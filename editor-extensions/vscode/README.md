@@ -27,6 +27,6 @@ This LSP Protocol client provides the the following language features for grain 
 
 - `package.json` - this is the manifest file in which you declare your language support and define
   the location of the grammar file that has been copied into your extension.
-- `syntaxes/grain.tmLanguage.json` - this is the Text mate grammar file that is used for tokenization.
+- `syntaxes/grain.json` - this is the Text mate grammar file that is used for tokenization.
 - `language-configuration.json` - this the language configuration, defining the tokens that are used for
   comments and brackets.

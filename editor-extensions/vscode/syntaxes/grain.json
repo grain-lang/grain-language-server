@@ -655,6 +655,7 @@
         { "include": "#records" },
         { "include": "#arrays" },
         { "include": "#lists" },
+        { "include": "#try-catch" },
         { "include": "#match" },
         { "include": "#pattern" },
         { "include": "#statement" },
@@ -1066,7 +1067,7 @@
     "keywords": {
       "patterns": [
         {
-          "match": "\\b(throw|exception|while|for|continue|break|return|match|when|assert|fail|from|include|use|provide|abstract|except|as)\\b",
+          "match": "\\b(throw|try|catch|exception|while|for|continue|break|return|match|when|assert|fail|from|include|use|provide|abstract|except|as)\\b",
           "name": "keyword.control.grain"
         },
         {
@@ -1418,6 +1419,48 @@
         },
         { "include": "#comments" },
         { "include": "#type-destructor" }
+      ]
+    },
+    "try-catch": {
+      "patterns": [
+        {
+          "begin": "\\b(try)\\b\\s*(\\{)",
+          "end": "(\\})",
+          "beginCaptures": {
+            "1": { "name": "keyword.control.grain" },
+            "2": { "name": "punctuation.definition.parameters.begin.grain" }
+          },
+          "endCaptures": {
+            "1": { "name": "punctuation.definition.parameters.end.grain" }
+          },
+          "patterns": [
+            {
+              "include": "#expressions"
+            }
+          ]
+        },
+        {
+          "begin": "\\b(catch)\\b\\s*(\\{)",
+          "end": "(\\})",
+          "beginCaptures": {
+            "1": { "name": "keyword.control.grain" },
+            "2": { "name": "punctuation.definition.parameters.begin.grain" }
+          },
+          "endCaptures": {
+            "1": { "name": "punctuation.definition.parameters.end.grain" }
+          },
+          "patterns": [
+            {
+              "include": "#pattern-variant"
+            }
+          ]
+        },
+        {
+          "match": "\\b(try|catch)\\b",
+          "captures": {
+            "1": { "name": "keyword.control.grain" }
+          }
+        }
       ]
     },
     "match": {
