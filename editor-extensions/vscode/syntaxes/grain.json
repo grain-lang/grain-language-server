@@ -660,6 +660,7 @@
         { "include": "#statement" },
         { "include": "#function-call" },
         { "include": "#keywords" },
+        { "include": "#hole" },
         { "include": "#constant" },
         { "include": "#type-annotations" },
         { "include": "#external-identifier" },
@@ -833,6 +834,14 @@
           }
         },
         { "include": "#identifier" }
+      ]
+    },
+    "hole": {
+      "patterns": [
+        {
+          "match": "\\b(_)\\b",
+          "name": "constant.language.hole.grain"
+        }
       ]
     },
     "constant": {
@@ -1066,7 +1075,7 @@
     "keywords": {
       "patterns": [
         {
-          "match": "\\b(throw|exception|while|for|continue|break|return|match|when|assert|fail|from|include|use|provide|abstract|except|as)\\b",
+          "match": "\\b(throw|exception|while|for|continue|break|return|match|partial|when|assert|fail|from|include|use|provide|abstract|except|as)\\b",
           "name": "keyword.control.grain"
         },
         {
